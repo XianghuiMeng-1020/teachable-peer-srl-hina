@@ -1,0 +1,22 @@
+# Private study data and everything derived from it -- never commit
+/data/
+/outputs/
+*.xlsx
+*.xls
+*.zip
+*.parquet
+*.graphml
+.env
+.env.*
+
+# Python / tooling
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+.DS_Store

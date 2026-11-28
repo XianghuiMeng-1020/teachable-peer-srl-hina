@@ -1,0 +1,134 @@
+{
+  "labels": {
+    "n": 1208,
+    "code_counts": {
+      "TASK_WORK": 536,
+      "NO_SRL_EVIDENCE": 445,
+      "MONITOR": 88,
+      "PLAN": 62,
+      "EVALUATE": 35,
+      "ORIENT_TASK": 22,
+      "ADAPT": 20
+    },
+    "pre_adjudication_raw_agreement": 0.892384,
+    "pre_adjudication_cohen_kappa": 0.832256,
+    "pre_adjudication_krippendorff_alpha_nominal": 0.831581
+  },
+  "rq1": {
+    "pooled_any_srl": {
+      "Multi-Agent": {
+        "n_any_srl": 111,
+        "n_messages": 574
+      },
+      "Single-Agent": {
+        "n_any_srl": 116,
+        "n_messages": 634
+      }
+    },
+    "session_any_srl": {
+      "mean_multi": 0.22703199512298494,
+      "mean_single": 0.20656654803182875,
+      "ci95_lo": -0.07807041493912271,
+      "ci95_hi": 0.12219629914870207
+    }
+  },
+  "event_layer": {
+    "process_eligible_messages": 763,
+    "excluded_messages": 15,
+    "retained_messages": 748,
+    "incidences": 931,
+    "ai_peer_incidences": 391,
+    "routing_ambiguous_ai_peer_incidences": 23,
+    "ai_peer_sessions": 16
+  },
+  "permutations": {
+    "original_complete_shared12": {
+      "n_multi": 16,
+      "n_single": 14,
+      "n_allocations": 145422675,
+      "exceedance_count": 4917,
+      "T": 0.3597611289388126,
+      "p": 3.3811783478745665e-05
+    },
+    "original_routing_shared12": {
+      "n_multi": 16,
+      "n_single": 14,
+      "n_allocations": 145422675,
+      "exceedance_count": 19546,
+      "T": 0.343835685459292,
+      "p": 0.00013440820009671806
+    },
+    "shared_conditional12": {
+      "n_multi": 14,
+      "n_single": 14,
+      "n_allocations": 40116600,
+      "exceedance_count": 773471,
+      "T": 0.32976775517912865,
+      "p": 0.019280572132234535
+    },
+    "rates12": {
+      "n_multi": 16,
+      "n_single": 14,
+      "n_allocations": 145422675,
+      "exceedance_count": 431392,
+      "T": 21.291557455259206,
+      "p": 0.002966469981383577
+    },
+    "srl_complete_shared10": {
+      "n_multi": 16,
+      "n_single": 14,
+      "n_allocations": 145422675,
+      "exceedance_count": 125,
+      "T": 0.3797521385122724,
+      "p": 8.595633383858467e-07
+    },
+    "srl_conditional10": {
+      "n_multi": 14,
+      "n_single": 14,
+      "n_allocations": 40116600,
+      "exceedance_count": 28335731,
+      "T": 0.1718531758073477,
+      "p": 0.7063343104849364
+    },
+    "full_incidence_complete_shared12": {
+      "n_multi": 16,
+      "n_single": 14,
+      "n_allocations": 145422675,
+      "exceedance_count": 43674,
+      "T": 0.3304814957884798,
+      "p": 0.00030032455392530773
+    },
+    "full_incidence_conditional12": {
+      "n_multi": 14,
+      "n_single": 14,
+      "n_allocations": 40116600,
+      "exceedance_count": 662511,
+      "T": 0.3362142237693929,
+      "p": 0.016514634839443022
+    },
+    "routing_conditional12": {
+      "n_multi": 14,
+      "n_single": 14,
+      "n_allocations": 40116600,
+      "exceedance_count": 4213995,
+      "T": 0.24206465641103353,
+      "p": 0.1050436726940967
+    },
+    "srl_routing_conditional10": {
+      "n_multi": 14,
+      "n_single": 14,
+      "n_allocations": 40116600,
+      "exceedance_count": 29783534,
+      "T": 0.16139305657735586,
+      "p": 0.7424241835050827
+    }
+  },
+  "primary_test": {
+    "T_obs": 0.3597611289388127,
+    "exact_p": 3.3811783478745665e-05
+  },
+  "routing_sensitivity_test": {
+    "T_obs": 0.34383568545929205,
+    "exact_p": 0.000134401323590011
+  }
+}

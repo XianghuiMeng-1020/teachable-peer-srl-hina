@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "srlhina"
+version = "1.0.0"
+description = "Session-level heterogeneous-interaction-network analysis of self-regulated learning evidence in Multi-Agent versus Single-Agent collaborative learning."
+requires-python = ">=3.13"
+dependencies = [
+    "numpy==2.5.3",
+    "pandas==3.0.5",
+    "openpyxl==3.1.5",
+    "networkx==3.7",
+    "matplotlib==3.11.1",
+    "hina==0.7.6",
+]
+
+[project.optional-dependencies]
+dev = ["pytest==9.1.1", "ruff"]
+
+[tool.setuptools.packages.find]
+include = ["srlhina*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 120
+target-version = "py313"
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]
+ignore = ["E501", "E701", "E702", "E741"]

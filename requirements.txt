@@ -1,0 +1,7 @@
+numpy==2.5.3
+pandas==3.0.5
+openpyxl==3.1.5
+networkx==3.7
+matplotlib==3.11.1
+hina==0.7.6
+pytest==9.1.1
